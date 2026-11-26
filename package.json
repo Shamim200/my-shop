@@ -30,5 +30,8 @@
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.13.1",
     "multer": "^2.5.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.1"
   }
 }
